@@ -6,6 +6,8 @@ Edit the text in PAGES, then run this again. privacy/ and support/ are plain HTM
 from html import escape
 from pathlib import Path
 
+from build_guides import LANGS as GUIDE_LANGS, sitemap_paths
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://marinecats.enheart.me/"
 
@@ -30,7 +32,7 @@ PAGES = {
         priv="No account, no ads, no tracking. MarineCats does not upload your photos or videos to us.",
         req="Requires an iPhone with iOS 26 or later. Made for SeaFrogs SF-PH-08, SF-PH-01 Pro and SF-PH-02 housings.",
         note="The vacuum check and the visual signals are extra aids. They do not replace your housing maker's leak test, an SMB, a dive light or a whistle. MarineCats is an independent app. It is not affiliated with SeaFrogs.",
-        sister="More apps from Enheart", ub="underwater photo and video color correction", bb="dive logbook",
+        sister="More apps from Enheart", ub="corrects the color of underwater photos and videos", bb="dive logbook for scuba divers and freedivers",
         support="Support", privacy="Privacy Policy"),
     "ko": dict(
         dir="ko/", label="한국어", nav="언어",
@@ -52,7 +54,7 @@ PAGES = {
         priv="계정, 광고, 추적이 없습니다. MarineCats는 사진과 영상을 개발자에게 업로드하지 않습니다.",
         req="iOS 26 이상의 iPhone이 필요합니다. SeaFrogs SF-PH-08, SF-PH-01 Pro, SF-PH-02 하우징에 맞춰 만들었습니다.",
         note="진공 점검과 시각 신호는 보조 기능입니다. 하우징 제조사의 누수 테스트, SMB, 다이브 라이트, 호루라기를 대체하지 않습니다. MarineCats는 독립적으로 만든 앱이며 SeaFrogs와 제휴 관계가 없습니다.",
-        sister="Enheart의 다른 앱", ub="수중 사진·영상 색보정", bb="다이브 로그북",
+        sister="Enheart의 다른 앱", ub="수중 사진과 영상의 색을 보정하는 앱", bb="스쿠버·프리다이버를 위한 다이브 로그북",
         support="지원", privacy="개인정보 처리방침"),
     "zh-Hans": dict(
         dir="zh-hans/", label="简体中文", nav="语言",
@@ -135,6 +137,9 @@ def render(lang, p):
         f'{" aria-current=" + chr(34) + "page" + chr(34) if code == lang else ""}>{q["label"]}</a></li>'
         for code, q in PAGES.items())
     feats = "\n".join(f"      <li>{escape(f)}</li>" for f in p["features"])
+    guides = ""
+    if lang in GUIDE_LANGS:
+        guides = f'  <section>\n    <h2><a href="guides/">{GUIDE_LANGS[lang]["index_title"]}</a></h2>\n    <p>{GUIDE_LANGS[lang]["index_lead"]}</p>\n  </section>\n\n'
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -181,7 +186,7 @@ def render(lang, p):
     </ul>
   </section>
 
-  <section class="card">
+{guides}  <section class="card">
     <h2>{t["priv_h"]}</h2>
     <p>{t["priv"]}</p>
     <p><a href="{up}privacy/">{t["privacy"]}</a></p>
@@ -194,8 +199,8 @@ def render(lang, p):
 
   <section class="card">
     <h2>{t["sister"]}</h2>
-    <p><a href="https://underblue.enheart.me/{p["dir"]}">UnderBlue</a> — {t["ub"]}</p>
-    <p><a href="https://apps.apple.com/app/id6813368660">Bubbly Dive Logbook</a> — {t["bb"]}</p>
+    <p><a href="https://underblue.enheart.me/{p["dir"]}">UnderBlue</a> — {t["ub"]} · <a href="https://apps.apple.com/app/id6815881625">App Store</a></p>
+    <p><a href="https://bubbly.enheart.me/">Bubbly Dive Logbook</a> — {t["bb"]} · <a href="https://apps.apple.com/app/id6813368660">App Store</a></p>
   </section>
   </main>
 
@@ -213,7 +218,7 @@ for lang, page in PAGES.items():
     out.parent.mkdir(exist_ok=True)
     out.write_text(render(lang, page), encoding="utf-8")
 
-paths = [p["dir"] for p in PAGES.values()] + ["support/", "privacy/"]
+paths = [p["dir"] for p in PAGES.values()] + ["support/", "privacy/"] + sitemap_paths()
 (ROOT / "sitemap.xml").write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in paths) + "</urlset>\n", encoding="utf-8")
