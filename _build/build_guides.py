@@ -39,7 +39,7 @@ GUIDES = {
     "dive-housing-vacuum-leak-test": {
         "ub": "guides/smartphone-underwater-housing/",
         "en": dict(
-            title="How to leak-test an iPhone dive housing with a vacuum pump",
+            title="How to vacuum leak-test an iPhone dive housing",
             desc="Check an iPhone dive housing before you get in: inspect the O-ring, pump out some air and watch whether the pressure holds.",
             lead="If your housing has a vacuum valve and pump, your iPhone's barometer can show whether the pressure inside holds. A pass does not promise the housing is watertight, so keep doing your maker's checks too.",
             sections=[
@@ -151,7 +151,7 @@ GUIDES = {
     "iphone-underwater-macro-lens-lock": {
         "ub": "guides/fix-blue-green-underwater-photos/",
         "en": dict(
-            title="Underwater macro with an iPhone: stop the lens from switching",
+            title="iPhone underwater macro: stop the lens from switching",
             desc="Why an iPhone changes lenses when you get close, and how to keep it on one lens behind a wet macro lens.",
             lead="When you move in close, iPhones with automatic macro switch to the ultra wide camera. With a wet macro lens on your housing port, the other camera may not look through it, and focus and framing change.",
             sections=[
