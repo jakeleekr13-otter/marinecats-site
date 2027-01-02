@@ -7,7 +7,7 @@ from html import escape
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://marinecats.enheart.me/"
+SITE = "https://divephone.enheart.me/"
 UB = "https://underblue.enheart.me/"
 UPDATED = "2026-12-29"
 APPS = {  # key -> (App Store URL, website URL for a language)

@@ -9,7 +9,7 @@ from pathlib import Path
 from build_guides import LANGS as GUIDE_LANGS, sitemap_paths
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://marinecats.enheart.me/"
+SITE = "https://divephone.enheart.me/"
 
 PAGES = {
     "en": dict(
