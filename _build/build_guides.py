@@ -19,7 +19,7 @@ LANGS = {
     "en": dict(dir="", label="English", nav="Language", guides="Guides", index_title="Dive housing guides for iPhone",
                index_lead="How to set up an iPhone in a dive housing: leak checks, screen and battery, and macro.",
                related="Related guides", app_h="About MarineCats",
-               app="MarineCats is a camera app for iPhone inside a dive housing, made for SeaFrogs SF-PH-08, SF-PH-01 Pro and SF-PH-02 housings. It needs iOS 26 or later and is coming soon to the App Store. It is an independent app and is not affiliated with SeaFrogs.",
+               app="MarineCats is a camera app for iPhone inside a dive housing, made for SeaFrogs SF-PH-08, SF-PH-01 Pro and SF-PH-02 housings. It needs iOS 26 or later and is available on the App Store. It is an independent app and is not affiliated with SeaFrogs.",
                ub_h="After the dive: our other apps", store="App Store", site="Website",
                ub="UnderBlue corrects the color of underwater photos and videos. From a MarineCats dive album you can share a photo or a video to it.",
                bb="Bubbly Dive Logbook is a logbook for scuba divers and freedivers. It can show the photos and videos from your dive day next to the log.",
@@ -27,7 +27,7 @@ LANGS = {
     "ko": dict(dir="ko/", label="한국어", nav="언어", guides="가이드", index_title="아이폰 다이빙 하우징 가이드",
                index_lead="다이빙 하우징에 아이폰을 넣을 때 필요한 누수 점검, 화면과 배터리, 접사 설정을 정리했습니다.",
                related="함께 읽기", app_h="MarineCats 소개",
-               app="MarineCats는 다이빙 하우징에 넣은 iPhone을 위한 카메라 앱으로, SeaFrogs SF-PH-08, SF-PH-01 Pro, SF-PH-02 하우징에 맞춰 만들었습니다. iOS 26 이상이 필요하며 App Store 출시 예정입니다. 독립적으로 만든 앱이고 SeaFrogs와 제휴 관계가 없습니다.",
+               app="MarineCats는 다이빙 하우징에 넣은 iPhone을 위한 카메라 앱으로, SeaFrogs SF-PH-08, SF-PH-01 Pro, SF-PH-02 하우징에 맞춰 만들었습니다. iOS 26 이상이 필요하며 App Store에서 받을 수 있습니다. 독립적으로 만든 앱이고 SeaFrogs와 제휴 관계가 없습니다.",
                ub_h="다이빙을 마친 뒤: 함께 쓰는 앱", store="App Store", site="웹사이트",
                ub="UnderBlue는 수중 사진과 영상의 색을 보정하는 앱입니다. MarineCats 다이브 앨범에서 사진이나 영상을 바로 공유할 수 있습니다.",
                bb="Bubbly Dive Logbook은 스쿠버·프리다이버를 위한 로그북 앱입니다. 다이빙한 날의 사진과 영상을 로그 옆에서 볼 수 있습니다.",
@@ -278,7 +278,7 @@ def build():
                        "ko": "UnderBlue의 수중 촬영 가이드도 읽어 보세요."}[lang]
             related = "\n".join(
                 f'      <li><a href="../{s}/">{escape(o[lang]["title"])}</a></li>' for s, o in GUIDES.items() if s != slug)
-            parts.append(f'  <section class="card">\n    <h2>{L["app_h"]}</h2>\n    <p>{escape(L["app"])}</p>\n  </section>')
+            parts.append(f'  <section class="card">\n    <h2>{L["app_h"]}</h2>\n    <p>{escape(L["app"])}</p>\n    <p><a href="https://apps.apple.com/app/id6853574512">{L["store"]}</a></p>\n  </section>')
             apps = "\n".join(
                 f'    <p>{escape(L[key])} <a href="{APPS[key][0]}">{L["store"]}</a> · <a href="{APPS[key][1](L)}">{L["site"]}</a></p>'
                 for key in ("ub", "bb"))

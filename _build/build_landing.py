@@ -17,7 +17,7 @@ PAGES = {
         title="MarineCats — Underwater Housing Dive Camera for iPhone",
         h1="Underwater housing dive camera",
         lead="A camera app for iPhone inside a dive housing. Control it with the housing's physical buttons.",
-        soon="Coming soon to the App Store", feat="Features",
+        store="Download on the App Store", feat="Features",
         features=[
             "Physical button control for photo, video, zoom and exposure",
             "Still photos while you record video",
@@ -39,7 +39,7 @@ PAGES = {
         title="MarineCats — 아이폰 수중 하우징 카메라",
         h1="수중 하우징 다이빙 카메라",
         lead="다이빙 하우징에 넣은 iPhone을 위한 카메라 앱입니다. 하우징의 물리 버튼으로 조작하세요.",
-        soon="App Store 출시 예정", feat="주요 기능",
+        store="App Store에서 받기", feat="주요 기능",
         features=[
             "사진, 동영상, 줌, 노출을 물리 버튼으로 조작",
             "동영상 녹화 중 사진 촬영",
@@ -61,7 +61,7 @@ PAGES = {
         title="MarineCats — iPhone 水下防水壳相机",
         h1="水下防水壳潜水相机",
         lead="为装在潜水防水壳中的 iPhone 设计的相机 App。使用防水壳的实体按键操作。",
-        soon="即将在 App Store 上线", feat="主要功能",
+        store="在 App Store 下载", feat="主要功能",
         features=[
             "用实体按键控制照片、视频、变焦和曝光",
             "录像时拍摄照片",
@@ -83,7 +83,7 @@ PAGES = {
         title="MarineCats — iPhone 水下防水殼相機",
         h1="水下防水殼潛水相機",
         lead="為裝在潛水防水殼中的 iPhone 設計的相機 App。使用防水殼的實體按鍵操作。",
-        soon="即將在 App Store 推出", feat="主要功能",
+        store="在 App Store 下載", feat="主要功能",
         features=[
             "用實體按鍵控制照片、影片、變焦和曝光",
             "錄影時拍攝照片",
@@ -105,7 +105,7 @@ PAGES = {
         title="MarineCats — Cámara submarina para iPhone con carcasa",
         h1="Cámara de buceo para carcasa submarina",
         lead="Una app de cámara para el iPhone dentro de una carcasa de buceo. Contrólala con los botones físicos de la carcasa.",
-        soon="Próximamente en el App Store", feat="Funciones",
+        store="Descargar en el App Store", feat="Funciones",
         features=[
             "Botones físicos para foto, video, zoom y exposición",
             "Fotos mientras grabas video",
@@ -176,7 +176,7 @@ def render(lang, p):
     <img src="{up}assets/icon-640.jpg" width="640" height="640" alt="MarineCats">
     <h1>{t["h1"]}</h1>
     <p class="lead">{t["lead"]}</p>
-    <p class="soon">{t["soon"]}</p>
+    <p class="soon"><a href="https://apps.apple.com/app/id6853574512">{t["store"]}</a></p>
   </section>
 
   <section>
