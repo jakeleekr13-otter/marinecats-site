@@ -14,7 +14,7 @@ SITE = "https://marinecats.enheart.me/"
 PAGES = {
     "en": dict(
         dir="", label="English", nav="Language",
-        title="MarineCats — Underwater Housing Dive Camera for iPhone",
+        title="Dive Phone — Underwater Housing Dive Camera for iPhone",
         h1="Underwater housing dive camera",
         lead="A camera app for iPhone inside a dive housing. Control it with the housing's physical buttons.",
         store="Download on the App Store", feat="Features",
@@ -29,14 +29,14 @@ PAGES = {
             "Button practice on land",
         ],
         priv_h="Private by design",
-        priv="No account, no ads, no tracking. MarineCats does not upload your photos or videos to us.",
+        priv="No account, no ads, no tracking. Dive Phone does not upload your photos or videos to us.",
         req="Requires an iPhone with iOS 26 or later. Made for SeaFrogs SF-PH-08, SF-PH-01 Pro and SF-PH-02 housings.",
-        note="The vacuum check and the visual signals are extra aids. They do not replace your housing maker's leak test, an SMB, a dive light or a whistle. MarineCats is an independent app. It is not affiliated with SeaFrogs.",
+        note="The vacuum check and the visual signals are extra aids. They do not replace your housing maker's leak test, an SMB, a dive light or a whistle. Dive Phone is an independent app. It is not affiliated with SeaFrogs.",
         sister="More apps from Enheart", ub="corrects the color of underwater photos and videos", bb="dive logbook for scuba divers and freedivers",
         support="Support", privacy="Privacy Policy"),
     "ko": dict(
         dir="ko/", label="한국어", nav="언어",
-        title="MarineCats — 아이폰 수중 하우징 카메라",
+        title="Dive Phone — 아이폰 수중 하우징 카메라",
         h1="수중 하우징 다이빙 카메라",
         lead="다이빙 하우징에 넣은 iPhone을 위한 카메라 앱입니다. 하우징의 물리 버튼으로 조작하세요.",
         store="App Store에서 받기", feat="주요 기능",
@@ -51,14 +51,14 @@ PAGES = {
             "육상 버튼 연습",
         ],
         priv_h="개인정보를 지키는 설계",
-        priv="계정, 광고, 추적이 없습니다. MarineCats는 사진과 영상을 개발자에게 업로드하지 않습니다.",
+        priv="계정, 광고, 추적이 없습니다. Dive Phone은 사진과 영상을 개발자에게 업로드하지 않습니다.",
         req="iOS 26 이상의 iPhone이 필요합니다. SeaFrogs SF-PH-08, SF-PH-01 Pro, SF-PH-02 하우징에 맞춰 만들었습니다.",
-        note="진공 점검과 시각 신호는 보조 기능입니다. 하우징 제조사의 누수 테스트, SMB, 다이브 라이트, 호루라기를 대체하지 않습니다. MarineCats는 독립적으로 만든 앱이며 SeaFrogs와 제휴 관계가 없습니다.",
+        note="진공 점검과 시각 신호는 보조 기능입니다. 하우징 제조사의 누수 테스트, SMB, 다이브 라이트, 호루라기를 대체하지 않습니다. Dive Phone은 독립적으로 만든 앱이며 SeaFrogs와 제휴 관계가 없습니다.",
         sister="Enheart의 다른 앱", ub="수중 사진과 영상의 색을 보정하는 앱", bb="스쿠버·프리다이버를 위한 다이브 로그북",
         support="지원", privacy="개인정보 처리방침"),
     "zh-Hans": dict(
         dir="zh-hans/", label="简体中文", nav="语言",
-        title="MarineCats — iPhone 水下防水壳相机",
+        title="Dive Phone — iPhone 水下防水壳相机",
         h1="水下防水壳潜水相机",
         lead="为装在潜水防水壳中的 iPhone 设计的相机 App。使用防水壳的实体按键操作。",
         store="在 App Store 下载", feat="主要功能",
@@ -73,14 +73,14 @@ PAGES = {
             "陆地按键练习",
         ],
         priv_h="重视隐私的设计",
-        priv="无需账户，没有广告，没有跟踪。MarineCats 不会将您的照片或视频上传给我们。",
+        priv="无需账户，没有广告，没有跟踪。Dive Phone 不会将您的照片或视频上传给我们。",
         req="需要运行 iOS 26 或更高版本的 iPhone。针对 SeaFrogs SF-PH-08、SF-PH-01 Pro 和 SF-PH-02 防水壳设计。",
-        note="真空检测和视觉信号仅为辅助功能，不能替代防水壳厂商的漏水测试、SMB、潜水手电或哨子。MarineCats 是独立开发的 App，与 SeaFrogs 没有关联。",
+        note="真空检测和视觉信号仅为辅助功能，不能替代防水壳厂商的漏水测试、SMB、潜水手电或哨子。Dive Phone 是独立开发的 App，与 SeaFrogs 没有关联。",
         sister="Enheart 的其他 App", ub="水下照片与视频调色", bb="潜水日志",
         support="支持", privacy="隐私政策"),
     "zh-Hant": dict(
         dir="zh-hant/", label="繁體中文", nav="語言",
-        title="MarineCats — iPhone 水下防水殼相機",
+        title="Dive Phone — iPhone 水下防水殼相機",
         h1="水下防水殼潛水相機",
         lead="為裝在潛水防水殼中的 iPhone 設計的相機 App。使用防水殼的實體按鍵操作。",
         store="在 App Store 下載", feat="主要功能",
@@ -95,14 +95,14 @@ PAGES = {
             "陸地按鍵練習",
         ],
         priv_h="重視隱私的設計",
-        priv="無需帳號，沒有廣告，沒有追蹤。MarineCats 不會將您的照片或影片上傳給我們。",
+        priv="無需帳號，沒有廣告，沒有追蹤。Dive Phone 不會將您的照片或影片上傳給我們。",
         req="需要執行 iOS 26 或以上版本的 iPhone。針對 SeaFrogs SF-PH-08、SF-PH-01 Pro 和 SF-PH-02 防水殼設計。",
-        note="真空檢測和視覺訊號僅為輔助功能，不能取代防水殼廠商的漏水測試、SMB、潛水手電筒或哨子。MarineCats 是獨立開發的 App，與 SeaFrogs 沒有關聯。",
+        note="真空檢測和視覺訊號僅為輔助功能，不能取代防水殼廠商的漏水測試、SMB、潛水手電筒或哨子。Dive Phone 是獨立開發的 App，與 SeaFrogs 沒有關聯。",
         sister="Enheart 的其他 App", ub="水下照片與影片調色", bb="潛水日誌",
         support="支援", privacy="隱私權政策"),
     "es": dict(
         dir="es/", label="Español", nav="Idioma",
-        title="MarineCats — Cámara submarina para iPhone con carcasa",
+        title="Dive Phone — Cámara submarina para iPhone con carcasa",
         h1="Cámara de buceo para carcasa submarina",
         lead="Una app de cámara para el iPhone dentro de una carcasa de buceo. Contrólala con los botones físicos de la carcasa.",
         store="Descargar en el App Store", feat="Funciones",
@@ -117,9 +117,9 @@ PAGES = {
             "Práctica de botones en tierra",
         ],
         priv_h="Privacidad desde el diseño",
-        priv="Sin cuenta, sin anuncios y sin seguimiento. MarineCats no nos envía tus fotos ni tus videos.",
+        priv="Sin cuenta, sin anuncios y sin seguimiento. Dive Phone no nos envía tus fotos ni tus videos.",
         req="Requiere un iPhone con iOS 26 o posterior. Pensada para las carcasas SeaFrogs SF-PH-08, SF-PH-01 Pro y SF-PH-02.",
-        note="La prueba de vacío y las señales visuales son ayudas adicionales. No sustituyen la prueba de fugas del fabricante de la carcasa, una boya SMB, una linterna de buceo ni un silbato. MarineCats es una app independiente y no está afiliada a SeaFrogs.",
+        note="La prueba de vacío y las señales visuales son ayudas adicionales. No sustituyen la prueba de fugas del fabricante de la carcasa, una boya SMB, una linterna de buceo ni un silbato. Dive Phone es una app independiente y no está afiliada a SeaFrogs.",
         sister="Más apps de Enheart", ub="corrección de color de fotos y videos submarinos", bb="diario de buceo",
         support="Soporte", privacy="Política de privacidad"),
 }
@@ -151,7 +151,7 @@ def render(lang, p):
 {alts}
   <link rel="alternate" hreflang="x-default" href="{SITE}">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="MarineCats">
+  <meta property="og:site_name" content="Dive Phone">
   <meta property="og:title" content="{t["title"]}">
   <meta property="og:description" content="{t["lead"]}">
   <meta property="og:url" content="{url}">
@@ -163,7 +163,7 @@ def render(lang, p):
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="{home}"><img src="{up}assets/apple-touch-icon.png" width="36" height="36" alt="">MarineCats</a>
+    <a class="brand" href="{home}"><img src="{up}assets/apple-touch-icon.png" width="36" height="36" alt="">Dive Phone</a>
     <nav aria-label="{t["nav"]}">
       <ul class="langs">
 {langs}
@@ -173,7 +173,7 @@ def render(lang, p):
 
   <main>
   <section class="hero">
-    <img src="{up}assets/icon-640.jpg" width="640" height="640" alt="MarineCats">
+    <img src="{up}assets/icon-640.jpg" width="640" height="640" alt="Dive Phone">
     <h1>{t["h1"]}</h1>
     <p class="lead">{t["lead"]}</p>
     <p class="soon"><a href="https://apps.apple.com/app/id6853574512">{t["store"]}</a></p>

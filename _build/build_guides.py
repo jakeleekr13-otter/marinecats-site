@@ -18,18 +18,18 @@ APPS = {  # key -> (App Store URL, website URL for a language)
 LANGS = {
     "en": dict(dir="", label="English", nav="Language", guides="Guides", index_title="Dive housing guides for iPhone",
                index_lead="How to set up an iPhone in a dive housing: leak checks, screen and battery, and macro.",
-               related="Related guides", app_h="About MarineCats",
-               app="MarineCats is a camera app for iPhone inside a dive housing, made for SeaFrogs SF-PH-08, SF-PH-01 Pro and SF-PH-02 housings. It needs iOS 26 or later and is available on the App Store. It is an independent app and is not affiliated with SeaFrogs.",
+               related="Related guides", app_h="About Dive Phone",
+               app="Dive Phone is a camera app for iPhone inside a dive housing, made for SeaFrogs SF-PH-08, SF-PH-01 Pro and SF-PH-02 housings. It needs iOS 26 or later and is available on the App Store. It is an independent app and is not affiliated with SeaFrogs.",
                ub_h="After the dive: our other apps", store="App Store", site="Website",
-               ub="UnderBlue corrects the color of underwater photos and videos. From a MarineCats dive album you can share a photo or a video to it.",
+               ub="UnderBlue corrects the color of underwater photos and videos. From a Dive Phone dive album you can share a photo or a video to it.",
                bb="Bubbly Dive Logbook is a logbook for scuba divers and freedivers. It can show the photos and videos from your dive day next to the log.",
                support="Support", privacy="Privacy Policy"),
     "ko": dict(dir="ko/", label="한국어", nav="언어", guides="가이드", index_title="아이폰 다이빙 하우징 가이드",
                index_lead="다이빙 하우징에 아이폰을 넣을 때 필요한 누수 점검, 화면과 배터리, 접사 설정을 정리했습니다.",
-               related="함께 읽기", app_h="MarineCats 소개",
-               app="MarineCats는 다이빙 하우징에 넣은 iPhone을 위한 카메라 앱으로, SeaFrogs SF-PH-08, SF-PH-01 Pro, SF-PH-02 하우징에 맞춰 만들었습니다. iOS 26 이상이 필요하며 App Store에서 받을 수 있습니다. 독립적으로 만든 앱이고 SeaFrogs와 제휴 관계가 없습니다.",
+               related="함께 읽기", app_h="Dive Phone 소개",
+               app="Dive Phone은 다이빙 하우징에 넣은 iPhone을 위한 카메라 앱으로, SeaFrogs SF-PH-08, SF-PH-01 Pro, SF-PH-02 하우징에 맞춰 만들었습니다. iOS 26 이상이 필요하며 App Store에서 받을 수 있습니다. 독립적으로 만든 앱이고 SeaFrogs와 제휴 관계가 없습니다.",
                ub_h="다이빙을 마친 뒤: 함께 쓰는 앱", store="App Store", site="웹사이트",
-               ub="UnderBlue는 수중 사진과 영상의 색을 보정하는 앱입니다. MarineCats 다이브 앨범에서 사진이나 영상을 바로 공유할 수 있습니다.",
+               ub="UnderBlue는 수중 사진과 영상의 색을 보정하는 앱입니다. Dive Phone 다이브 앨범에서 사진이나 영상을 바로 공유할 수 있습니다.",
                bb="Bubbly Dive Logbook은 스쿠버·프리다이버를 위한 로그북 앱입니다. 다이빙한 날의 사진과 영상을 로그 옆에서 볼 수 있습니다.",
                support="지원", privacy="개인정보 처리방침"),
 }
@@ -49,7 +49,7 @@ GUIDES = {
                     "Make sure your housing has a vacuum valve and pump. If it does not, follow the maker's method.",
                     "Keep the housing in the shade. Air warming in the sun or cooling in water changes the pressure and can upset the result.",
                 ])]),
-                ("Run the check in MarineCats", [("ol", [
+                ("Run the check in Dive Phone", [("ol", [
                     "Open Pre-Dive Checklist and tap Start Vacuum Seal Check.",
                     "Put the iPhone in, close the housing and pump the air out. Stay on the checklist screen. The check stops if you close it or leave the app.",
                     "When the pressure is 8 kPa below the starting value, a 60-second hold test starts by itself.",
@@ -58,7 +58,7 @@ GUIDES = {
                 ("Reading the result", [
                     "Leak warning: do not dive. Open the housing, clean the O-ring and groove, and test again.",
                     "Pass: no leak was detected during those 60 seconds. The test does not cover pressure at depth, a very slow leak or a leak that starts when you press a button.",
-                    "8 kPa, 60 seconds and 0.8 kPa are the values MarineCats uses. They are not a housing maker's rating. If your maker gives other values, follow the maker.",
+                    "8 kPa, 60 seconds and 0.8 kPa are the values Dive Phone uses. They are not a housing maker's rating. If your maker gives other values, follow the maker.",
                 ]),
                 ("If your pump has its own gauge or light", ["Follow that indicator and its instructions. In the first few meters, ask your buddy to look for bubbles."]),
             ]),
@@ -73,7 +73,7 @@ GUIDES = {
                     "진공 밸브와 펌프가 있는 하우징인지 확인합니다. 없다면 제조사가 안내하는 방법을 따릅니다.",
                     "하우징을 그늘에 둡니다. 햇볕에 데워지거나 물에 식으면 압력이 바뀌어 결과가 흔들릴 수 있습니다.",
                 ])]),
-                ("MarineCats로 점검하는 순서", [("ol", [
+                ("Dive Phone으로 점검하는 순서", [("ol", [
                     "'입수 전 체크리스트'를 열고 '진공 씰 체크 시작'을 누릅니다.",
                     "아이폰을 넣고 하우징을 닫은 뒤 펌프로 공기를 뺍니다. 체크리스트 화면은 그대로 둡니다. 화면을 닫거나 앱을 벗어나면 점검이 멈춥니다.",
                     "압력이 시작값보다 8 kPa 낮아지면 60초 유지 시험이 자동으로 시작됩니다.",
@@ -82,7 +82,7 @@ GUIDES = {
                 ("결과 읽는 법", [
                     "누수 경고가 뜨면 들어가지 마세요. 하우징을 열고 O링과 홈을 닦은 뒤 다시 점검합니다.",
                     "통과는 그 60초 동안 새는 것이 감지되지 않았다는 뜻입니다. 수심의 압력, 아주 느린 누수, 버튼을 누를 때 생기는 누수까지 확인한 것은 아닙니다.",
-                    "8 kPa, 60초, 0.8 kPa는 MarineCats가 쓰는 기준이며 하우징 제조사의 규격이 아닙니다. 제조사가 다른 수치를 안내하면 제조사를 따르세요.",
+                    "8 kPa, 60초, 0.8 kPa는 Dive Phone이 쓰는 기준이며 하우징 제조사의 규격이 아닙니다. 제조사가 다른 수치를 안내하면 제조사를 따르세요.",
                 ]),
                 ("펌프에 게이지나 표시등이 있다면", ["그 표시와 설명서를 따르세요. 입수 직후 몇 미터에서는 버디에게 기포가 나오는지 봐 달라고 하세요."]),
             ]),
@@ -100,8 +100,8 @@ GUIDES = {
                     "Guided Access (Settings > Accessibility) keeps the iPhone on one app. Triple-click the side button to start it. If your buttons send volume signals, leave Volume Buttons on in its options.",
                     "Free up storage and charge the battery. 4K 60 fps video fills space and warms the phone faster than lower settings.",
                 ])]),
-                ("Screen and battery in MarineCats", [
-                    "While you are in dive mode, MarineCats stops the iPhone from auto-locking and dims the screen in steps instead. With the default settings:",
+                ("Screen and battery in Dive Phone", [
+                    "While you are in dive mode, Dive Phone stops the iPhone from auto-locking and dims the screen in steps instead. With the default settings:",
                     ("ul", [
                         "After about 20 seconds the screen dims. Pressing the shutter wakes it and takes the shot.",
                         "After about 60 seconds the screen goes black. Pressing the shutter wakes it and takes the shot. Other buttons only wake it.",
@@ -112,7 +112,7 @@ GUIDES = {
                 ("Heat and storage", [
                     "Keep the phone and housing out of direct sun before the dive.",
                     ("ul", [
-                        "When the iPhone reports serious heat, MarineCats turns off preview assists, limits the torch and records the next clip at 30 fps (on by default).",
+                        "When the iPhone reports serious heat, Dive Phone turns off preview assists, limits the torch and records the next clip at 30 fps (on by default).",
                         "At critical heat it saves the current recording and pauses the camera to cool down.",
                         "With less than 1.5 GB free it does not start a new video.",
                     ]),
@@ -129,8 +129,8 @@ GUIDES = {
                     "사용법 유도(설정 > 손쉬운 사용)를 켜면 아이폰이 한 앱에 고정됩니다. 측면 버튼을 세 번 눌러 시작합니다. 하우징 버튼이 음량 신호를 쓴다면 옵션에서 음량 버튼을 켜 둡니다.",
                     "저장 공간을 비우고 배터리를 채웁니다. 4K 60fps 영상은 낮은 설정보다 공간을 빨리 채우고 발열도 큽니다.",
                 ])]),
-                ("MarineCats의 화면과 배터리 관리", [
-                    "다이브 모드에서 MarineCats는 아이폰이 자동으로 잠기지 않게 하고, 대신 화면을 단계적으로 어둡게 합니다. 기본 설정은 이렇습니다.",
+                ("Dive Phone의 화면과 배터리 관리", [
+                    "다이브 모드에서 Dive Phone은 아이폰이 자동으로 잠기지 않게 하고, 대신 화면을 단계적으로 어둡게 합니다. 기본 설정은 이렇습니다.",
                     ("ul", [
                         "20초쯤 지나면 화면이 어두워집니다. 이때 셔터를 누르면 화면이 밝아지면서 바로 찍힙니다.",
                         "60초쯤 지나면 검은 화면이 됩니다. 셔터를 누르면 화면이 깨어나면서 찍히고, 다른 버튼은 화면만 켭니다.",
@@ -141,7 +141,7 @@ GUIDES = {
                 ("발열과 저장 공간", [
                     "입수 전에는 아이폰과 하우징을 직사광선에 두지 마세요.",
                     ("ul", [
-                        "아이폰이 '심각' 발열을 알리면 MarineCats는 미리보기 보조 기능을 끄고 토치를 낮추며, 다음 영상은 30fps로 녹화합니다(기본 켜짐).",
+                        "아이폰이 '심각' 발열을 알리면 Dive Phone은 미리보기 보조 기능을 끄고 토치를 낮추며, 다음 영상은 30fps로 녹화합니다(기본 켜짐).",
                         "'위험' 발열이면 녹화 중인 영상을 저장하고 식을 때까지 카메라를 멈춥니다.",
                         "남은 공간이 1.5GB보다 적으면 새 영상 녹화를 시작하지 않습니다.",
                     ]),
@@ -156,7 +156,7 @@ GUIDES = {
             lead="When you move in close, iPhones with automatic macro switch to the ultra wide camera. With a wet macro lens on your housing port, the other camera may not look through it, and focus and framing change.",
             sections=[
                 ("In the built-in Camera app", ["On models with automatic macro, turn on Settings > Camera > Macro Control. A flower button then appears in the Camera app and lets you turn the automatic switch off. To keep your choice, turn on Macro Control under Preserve Settings. Do this on land. Names can differ by model and iOS version."]),
-                ("Lens lock in MarineCats", [
+                ("Lens lock in Dive Phone", [
                     "Wet Lens Lock blocks automatic switching and keeps zoom between 1x and 2x, so the camera does not jump to the ultra wide or a long telephoto.",
                     ("ul", [
                         "Turn it on from the LENS item in the quick menu, or pick the P2 Macro preset.",
@@ -167,7 +167,7 @@ GUIDES = {
                     "Check for bubbles between the port and the wet lens after you get in.",
                     "A wet macro lens focuses in a narrow range. Move the whole camera slowly in and out and take several shots.",
                 ])]),
-                ("Send your shots to UnderBlue", ["From a MarineCats dive album you can share a photo or a video to UnderBlue, our color correction app. Sharing several photos at once, up to 10, is for correcting in a batch, which needs UnderBlue Pro."]),
+                ("Send your shots to UnderBlue", ["From a Dive Phone dive album you can share a photo or a video to UnderBlue, our color correction app. Sharing several photos at once, up to 10, is for correcting in a batch, which needs UnderBlue Pro."]),
             ]),
         "ko": dict(
             title="아이폰 수중 접사: 렌즈가 멋대로 바뀌지 않게 하기",
@@ -175,7 +175,7 @@ GUIDES = {
             lead="자동 매크로가 있는 아이폰은 가까이 다가가면 초광각 카메라로 바꿉니다. 하우징 앞에 습식 접사 렌즈를 달았다면 바뀐 카메라는 그 렌즈를 제대로 통과하지 않을 수 있고, 초점과 구도가 달라집니다.",
             sections=[
                 ("기본 카메라 앱에서", ["자동 매크로가 있는 모델은 설정 > 카메라 > '매크로 제어'를 켭니다. 그러면 카메라 앱에 꽃 모양 버튼이 나타나 자동 전환을 끌 수 있습니다. 끈 상태를 유지하려면 '설정 유지'에서 매크로 제어를 켭니다. 땅에서 미리 해 두세요. 모델과 iOS 버전에 따라 이름이 다를 수 있습니다."]),
-                ("MarineCats의 습식 렌즈 고정", [
+                ("Dive Phone의 습식 렌즈 고정", [
                     "습식 렌즈 고정은 자동 전환을 막고 줌을 1x에서 2x 사이로 제한합니다. 초광각이나 긴 망원으로 갑자기 넘어가지 않습니다.",
                     ("ul", [
                         "퀵 메뉴의 '렌즈' 항목에서 켜거나, P2 접사 프리셋을 고릅니다.",
@@ -186,7 +186,7 @@ GUIDES = {
                     "입수한 뒤 포트와 습식 렌즈 사이에 기포가 없는지 확인합니다.",
                     "습식 접사 렌즈는 초점이 맞는 거리가 좁습니다. 카메라 전체를 천천히 앞뒤로 움직이며 여러 장 찍습니다.",
                 ])]),
-                ("UnderBlue로 색 보정하기", ["MarineCats 다이브 앨범에서 원본 사진이나 영상을 색 보정 앱 UnderBlue로 공유할 수 있습니다. 여러 장(최대 10장)을 한 번에 보정하려면 UnderBlue Pro가 필요합니다."]),
+                ("UnderBlue로 색 보정하기", ["Dive Phone 다이브 앨범에서 원본 사진이나 영상을 색 보정 앱 UnderBlue로 공유할 수 있습니다. 여러 장(최대 10장)을 한 번에 보정하려면 UnderBlue Pro가 필요합니다."]),
             ]),
     },
 }
@@ -216,13 +216,13 @@ def page(lang, path, title, desc, body):
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{escape(title)} | MarineCats</title>
+  <title>{escape(title)} | Dive Phone</title>
   <meta name="description" content="{escape(desc)}">
   <link rel="canonical" href="{url}">
 {alts}
   <link rel="alternate" hreflang="x-default" href="{SITE}{path}">
   <meta property="og:type" content="article">
-  <meta property="og:site_name" content="MarineCats">
+  <meta property="og:site_name" content="Dive Phone">
   <meta property="og:title" content="{escape(title)}">
   <meta property="og:description" content="{escape(desc)}">
   <meta property="og:url" content="{url}">
@@ -232,7 +232,7 @@ def page(lang, path, title, desc, body):
 </head>
 <body>
   <header class="top">
-    <a class="brand" href="{up}{L["dir"] or "./"}"><img src="{up}assets/apple-touch-icon.png" width="36" height="36" alt="">MarineCats</a>
+    <a class="brand" href="{up}{L["dir"] or "./"}"><img src="{up}assets/apple-touch-icon.png" width="36" height="36" alt="">Dive Phone</a>
     <nav aria-label="{L["nav"]}">
       <ul class="langs">
 {langs}
